@@ -58,3 +58,7 @@ htmlcov/
 .docker/
 
 *.csv
+
+# Ignore large CSVs
+moroccan_students_scholarship_dataset_500k.csv
+moroccan_students_scholarship_dataset_CLEANED.csv
