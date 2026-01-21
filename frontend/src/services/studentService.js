@@ -25,7 +25,7 @@ const flattenStudent = (student) => {
 
 const studentService = {
   // Get all students
-  getAllStudents: async (skip = 0, limit = 10) => {
+  getAllStudents: async (skip = 0, limit = 10000) => {
     try {
       const response = await api.get('/etudiants/', {
         params: { saut: skip, limite: limit }

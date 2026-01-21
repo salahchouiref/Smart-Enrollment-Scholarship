@@ -101,7 +101,7 @@ const Slide1 = () => {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 text-white text-xs sm:text-sm md:text-base">
             <div className="text-center">
               <p className="text-xs opacity-70 mb-1.5 font-semibold uppercase">Réalisé par</p>
-              <p className="font-bold text-white text-base sm:text-lg md:text-xl drop-shadow-lg tracking-wide">Chouiref Salaheddine - Gabbadi Anas</p>
+              <p className="font-bold text-white text-base sm:text-lg md:text-xl drop-shadow-lg tracking-wide">Chouiref Salaheddine  Gabbadi Anas</p>
             </div>
             <div className="text-center">
               <p className="text-xs opacity-70 mb-1.5 font-semibold uppercase">Encadré par</p>

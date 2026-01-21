@@ -143,8 +143,6 @@ async def lister_etudiants(saut: int = 0, limite: int = 10):
         # Récupérer les étudiants avec pagination
         etudiants = list(
             collection_etudiants.find()
-            .skip(saut)
-            .limit(limite)
         )
         
         # Convertir les _id MongoDB en string
