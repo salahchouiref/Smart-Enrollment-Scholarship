@@ -50,9 +50,22 @@ dist/
 # Conda environments
 .conda/
 
+# Git internal files (should never be tracked)
+HEAD
+config
+description
+info/
+hooks/
+objects/
+refs/
+
 # Coverage
 .coverage
 htmlcov/
+
+# Root-level artifacts
+output.log
+package-lock.json
 
 # Docker
 .docker/
